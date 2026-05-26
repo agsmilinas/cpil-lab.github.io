@@ -11,21 +11,21 @@ interests:
   - Graph dynamical systems
   - High-resolution computer simulations
   - Computational neuroscience
+  - AI Agents
 bio: >-
   I am a Ph.D. candidate in Computer Science at McGill University, affiliated
-  with Mila – Quebec AI Institute and The Neuro. My research focuses on
-  scalable, biologically informed AI systems for high-resolution brain dynamics
-  simulation, multimodal neuroimaging integration, and scientific machine
-  learning. I develop computational frameworks that combine neural field
-  modeling, graph-based dynamical systems, large-scale neuroanatomical data, and
-  LLM-based orchestration to make complex brain simulations more accessible,
-  interpretable, and reproducible.
+  with Mila – Quebec AI Institute and The Neuro. My research focuses on building
+  scalable AI systems for scientific computing, multimodal data integration, and
+  intelligent automation. I develop computational frameworks that combine deep
+  learning, graph-based modeling, large language models, high-performance
+  computing, and data-driven simulation to transform complex, high-dimensional
+  data into interpretable and useful systems.
 
 
-  Before my Ph.D., I completed a B.Sc. in Mechatronics Engineering at Tecnológico de Monterrey and a Master’s in Computer Science and Engineering at UNAM, where I developed a real-time sign language translation system using deep convolutional networks. Alongside my academic work, I bring industry experience from roles in data science, cloud AI, and machine learning engineering at organizations including Google, Coca-Cola, IBM, Distillery, Lumiata, and P&G.
+  Before my Ph.D., I completed a B.Sc. in Mechatronics Engineering at Tecnológico de Monterrey (Mexico) and a Master’s in Computer Science and Engineering at UNAM (Mexico), where I developed a real-time sign language translation system using deep convolutional networks. Alongside my academic work, I bring nearly a decade of industry experience across data science, cloud AI, and machine learning engineering, with roles at Google, Coca-Cola, IBM, and P&G.
 
 
-  My broader interests include deep learning, computer vision, responsible AI, multimodal integration, scientific simulation, and AI systems for medical and neuroimaging applications.
+  My broader interests include machine learning, deep learning, computer vision, natural language processing, responsible AI, multimodal systems, scientific machine learning, AI agents, and scalable software infrastructure for real-world AI applications.
 
 
   Selected publications and accepted works
